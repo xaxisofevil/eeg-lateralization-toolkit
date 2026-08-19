@@ -1,0 +1,8 @@
+mne>=1.6
+mne-qt-browser
+numpy
+scipy
+matplotlib
+pyqtgraph
+PyQt5
+edfio          # only needed to run make_test_edf.py (EDF export)

@@ -1,0 +1,3 @@
+comparison,n_windows,onset_right_left_ratio,baseline_ratio_p50,baseline_ratio_p90,baseline_ratio_p95,onset_ratio_percentile,onset_li,baseline_li_p50,baseline_li_p90,baseline_li_p95,onset_li_percentile
+random_awake,200,14.222,1.225,1.365,1.391,100.0,0.869,0.101,0.154,0.163,100.0
+random_established_sleep,200,14.222,13.000,21.000,22.700,64.9,0.869,1.000,1.000,1.000,24.0

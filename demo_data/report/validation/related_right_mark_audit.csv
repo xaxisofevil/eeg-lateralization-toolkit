@@ -1,0 +1,12 @@
+label_set,index,event_type,text,start_s,end_s,duration_s,match_rule,hit,nearest_detection_s,nearest_delta_s,nearest_peak_channel,nearest_primary_uv,nearest_contra_uv,nearest_frontal_uv,nearest_lateral_ratio,nearest_frontal_ratio
+related_right_posterior_annotations,1,UserClipEvent,right occipital parietal sw,63.687,68.836,5.150,interval +/- 5s,1,63.700,0.013,P4,111.126,14.030,4.718,7.920,0.042
+related_right_posterior_annotations,2,UserClipEvent,right occipital parietal sw,67.713,75.616,7.903,interval +/- 5s,1,67.730,0.017,T6,94.122,11.039,4.036,8.526,0.043
+related_right_posterior_annotations,3,UserClipEvent,right occipital parietal sw,76.765,82.685,5.921,interval +/- 5s,1,76.750,-0.015,T6,116.700,11.818,5.210,9.875,0.045
+related_right_posterior_annotations,4,UserClipEvent,right occipital parietal sw,85.490,92.648,7.158,interval +/- 5s,1,85.500,0.010,O2,94.884,16.915,3.680,5.609,0.039
+related_right_posterior_annotations,5,UserClipEvent,right occipital parietal sw,96.351,98.416,2.065,interval +/- 5s,1,96.360,0.009,P4,97.645,14.592,29.898,6.691,0.306
+related_right_posterior_annotations,6,UserClipEvent,right occipital parietal sw,98.691,106.550,7.858,interval +/- 5s,1,98.710,0.019,O2,100.216,17.069,5.310,5.871,0.053
+related_right_posterior_annotations,7,UserClipEvent,right occipital parietal sw,105.257,107.228,1.971,interval +/- 5s,1,105.270,0.013,P4,103.927,12.679,4.158,8.197,0.040
+related_right_posterior_annotations,8,UserClipEvent,right occipital parietal sw,108.537,111.952,3.415,interval +/- 5s,1,108.520,-0.017,P4,108.120,14.362,3.052,7.528,0.028
+related_right_posterior_annotations,9,UserClipEvent,sleep onset with increased rt. occipital parietal sw,6000.000,6300.000,300.000,interval +/- 5s,1,5999.250,-0.750,T6,14.425,10.421,3.492,1.384,0.242
+related_right_posterior_annotations,10,UserClipEvent,right occipital parietal sw,6002.319,6010.144,7.825,interval +/- 5s,1,6002.330,0.011,O2,94.563,5.540,3.396,17.069,0.036
+related_right_posterior_annotations,11,UserClipEvent,right occipital parietal sw,6011.422,6016.096,4.673,interval +/- 5s,1,6011.410,-0.012,T6,97.260,4.003,2.677,24.297,0.028

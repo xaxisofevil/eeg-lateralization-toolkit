@@ -1,0 +1,5 @@
+target,comparison,n_windows,target_right_left_ratio,baseline_ratio_p50,baseline_ratio_p90,baseline_ratio_p95,target_ratio_percentile,target_li,baseline_li_p50,baseline_li_p90,baseline_li_p95,target_li_percentile
+tech_sleep_onset_start_target_1h_to_2h,random_awake_1h,200,70.667,1.189,1.226,1.235,100.0,0.972,0.086,0.102,0.105,100.0
+tech_sleep_onset_start_target_1h_to_2h,random_established_sleep_1h,200,70.667,62.500,82.500,97.525,83.5,0.972,0.968,0.976,0.980,86.0
+first_asleep_marker_target_1h_to_2h,random_awake_1h,200,104.500,1.189,1.226,1.235,100.0,0.981,0.086,0.102,0.105,100.0
+first_asleep_marker_target_1h_to_2h,random_established_sleep_1h,200,104.500,62.500,82.500,97.525,99.5,0.981,0.968,0.976,0.980,100.0

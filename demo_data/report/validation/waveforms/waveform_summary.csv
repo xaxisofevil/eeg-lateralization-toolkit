@@ -1,0 +1,4 @@
+window,start_s,end_s,right_detections,left_mirror_detections,right_event_avg_right_left_ratio,right_event_avg_li,right_event_avg_frontal_right_ratio,right_event_avg_eye_right_ratio,left_event_avg_right_left_ratio,left_event_avg_li,left_event_avg_frontal_right_ratio,left_event_avg_eye_right_ratio
+technician_sleep_onset_clip,6000.000,6300.000,132,9,55.746,0.965,0.019,0.018,0.492,-0.341,0.199,0.252
+first_30m_after_asleep_marker,6300.000,8100.000,106,1,40.862,0.952,0.016,0.014,1.030,0.015,0.130,0.098
+technician_slow_sleep_clip,6600.000,6900.000,22,0,28.915,0.933,0.028,0.038,nan,nan,nan,nan

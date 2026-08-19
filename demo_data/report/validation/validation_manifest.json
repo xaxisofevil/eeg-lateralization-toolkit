@@ -1,0 +1,189 @@
+{
+  "created_utc": "2026-08-19T15:49:28.769255+00:00",
+  "root": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit",
+  "versions": {
+    "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "mne": "1.12.1",
+    "matplotlib": "3.11.0"
+  },
+  "inputs": {
+    "edf": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\demo_recording.edf",
+      "size": 44106584,
+      "sha256": "58581693efb3caec1c9f7eb2f6f357ea906d2ce3ccaafef01bf311f695f0a575"
+    },
+    "events": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\demo_events.sqlite",
+      "size": 8192,
+      "sha256": "60f4aa4e79ca289e9ce6237e6e03f16c7f49c59a35d1fb61860344ca50105d91"
+    }
+  },
+  "scripts": {
+    "detector.py": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\detector.py",
+      "size": 7768,
+      "sha256": "a9fb24cbb8804ff1d1200d9420d91c33521d2b5830ded5185e4134b0032f384e"
+    },
+    "validate_detector.py": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\validate_detector.py",
+      "size": 20471,
+      "sha256": "61ce0747eb333616cf04c0e8e20d2e1cfdff2300faf772e484c547bab507b1fc"
+    },
+    "baseline_audit.py": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\baseline_audit.py",
+      "size": 6425,
+      "sha256": "817e85c53149db0b9156ffc3f0eeb09f4c0f8709db13a89c721f3970df0fd63d"
+    },
+    "post_onset_audit.py": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\post_onset_audit.py",
+      "size": 7584,
+      "sha256": "791e5635ebf9350cdcef06cbd9d3d303b46217d605d238c6fcf3d605da3f8aee"
+    },
+    "post_onset_bins.py": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\post_onset_bins.py",
+      "size": 7641,
+      "sha256": "dd3e68b4cd3b62afa89268b2083dd3df860d6d08077c07fe04e1f2154d65e257"
+    },
+    "waveform_audit.py": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\waveform_audit.py",
+      "size": 8870,
+      "sha256": "ef8d5d1ba57afa31abcc7b1106e5cbf4fd7a6567d04c29aaa5f9fcf383a85b62"
+    },
+    "sweep_detector.py": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\sweep_detector.py",
+      "size": 5484,
+      "sha256": "cff97588461769ea3b5f9220125e3d518563726095391cdd66528c8dd24a050f"
+    }
+  },
+  "commands": [
+    {
+      "args": [
+        "C:\\Users\\ericm\\projects\\eeg_review\\.venv\\Scripts\\python.exe",
+        "validate_detector.py"
+      ],
+      "returncode": 0,
+      "stdout": "Loading detector channels ...\nLoaded 10 channels, 5.08 h\nRunning right detector ...\nRunning left mirror detector ...\n\nDetector validation summary\nsettings: K=3, lateral_ratio=1.3, frontal_ratio=0.9\nright detections: 4684 (15.36/min)\nleft mirror detections: 3234 (10.60/min)\nright candidates: 23260, lateral veto 18383, frontal veto 112\nexact right marks: 10/10 matched\nrelated right/posterior annotations: 11/11 matched\nmatch rule: clips use interval +/- 5s, point marks use +/- 30s\nnull exact_right_occipital_parietal_sw: observed 10/10, null p50 10, p95 10\nnull related_right_posterior_annotations: observed 11/11, null p50 11, p95 11\n\nSleep-onset audit windows\neyes_closed_to_sleep_onset_clip: right 1, left 1, R-L/min 0.000\ntechnician_sleep_onset_clip: right 128, left 9, R-L/min 23.800\nfirst_30m_after_asleep_marker: right 104, left 1, R-L/min 3.433\ntechnician_slow_sleep_clip: right 21, left 0, R-L/min 4.200\nrandom_awake_baseline: right 211, left 170, R-L/min 8.200\n\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\exact_right_mark_audit.csv\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\exact_right_candidate_audit.csv\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\related_right_mark_audit.csv\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\mark_match_null_audit.csv\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\sleep_onset_window_audit.csv\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\sleep_related_annotations.csv\n"
+    },
+    {
+      "args": [
+        "C:\\Users\\ericm\\projects\\eeg_review\\.venv\\Scripts\\python.exe",
+        "baseline_audit.py"
+      ],
+      "returncode": 0,
+      "stdout": "Loading detector channels ...\nRunning detector ...\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\baseline_audit.csv\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\baseline_audit_summary.csv\nrandom_awake: onset R/L percentile 100.0, onset LI percentile 100.0\nrandom_established_sleep: onset R/L percentile 64.9, onset LI percentile 24.0\n"
+    },
+    {
+      "args": [
+        "C:\\Users\\ericm\\projects\\eeg_review\\.venv\\Scripts\\python.exe",
+        "post_onset_audit.py"
+      ],
+      "returncode": 0,
+      "stdout": "Loading detector channels ...\nRunning detector ...\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_audit.csv\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_audit_summary.csv\ntech_sleep_onset_start_target_1h_to_2h vs random_awake_1h: R/L percentile 100.0, LI percentile 100.0\ntech_sleep_onset_start_target_1h_to_2h vs random_established_sleep_1h: R/L percentile 83.5, LI percentile 86.0\nfirst_asleep_marker_target_1h_to_2h vs random_awake_1h: R/L percentile 100.0, LI percentile 100.0\nfirst_asleep_marker_target_1h_to_2h vs random_established_sleep_1h: R/L percentile 99.5, LI percentile 100.0\n"
+    },
+    {
+      "args": [
+        "C:\\Users\\ericm\\projects\\eeg_review\\.venv\\Scripts\\python.exe",
+        "post_onset_bins.py"
+      ],
+      "returncode": 0,
+      "stdout": "Loading detector channels ...\nRunning detector ...\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_bins.csv\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_bins\\tech_sleep_onset_start_bins.png\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_bins\\first_asleep_marker_bins.png\n"
+    },
+    {
+      "args": [
+        "C:\\Users\\ericm\\projects\\eeg_review\\.venv\\Scripts\\python.exe",
+        "waveform_audit.py"
+      ],
+      "returncode": 0,
+      "stdout": "Loading waveform channels ...\nRunning detector ...\nwrote C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\waveforms\\waveform_summary.csv\n"
+    }
+  ],
+  "outputs": {
+    "exact_right_mark_audit.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\exact_right_mark_audit.csv",
+      "size": 1909,
+      "sha256": "a15faec2bc425e621d612ead80625e1c229f32a1ed31738cff09445523e8c61b"
+    },
+    "exact_right_candidate_audit.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\exact_right_candidate_audit.csv",
+      "size": 85105,
+      "sha256": "7da04ccb2a41f8a89af6778a68f4e8278d0bd2fd2b6b664cbb5336019c12c547"
+    },
+    "related_right_mark_audit.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\related_right_mark_audit.csv",
+      "size": 2131,
+      "sha256": "3d9df0a8a64f3bcb09db892fcc97a0aa53807776215dbbec864ee45b102f0f67"
+    },
+    "mark_match_null_audit.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\mark_match_null_audit.csv",
+      "size": 302,
+      "sha256": "3e1accb4f45e5539960fe89049f8424ff23a216201278722c94cb18eaa66a3c0"
+    },
+    "sleep_onset_window_audit.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\sleep_onset_window_audit.csv",
+      "size": 615,
+      "sha256": "0d4a4447f1d45640f75fd7b1b34e48645da13f9e7691366b0d078056a58713c8"
+    },
+    "sleep_related_annotations.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\sleep_related_annotations.csv",
+      "size": 331,
+      "sha256": "9d479275758e6e5105808bea76cddfd5cb1ba374721ddf7315ce9f5ec81a1a43"
+    },
+    "baseline_audit.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\baseline_audit.csv",
+      "size": 32961,
+      "sha256": "2550df1462b3a6fb48c1c9535874ecd1a5a69791c974029fea6d05ecfe0a2d1b"
+    },
+    "baseline_audit_summary.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\baseline_audit_summary.csv",
+      "size": 373,
+      "sha256": "c58ee66578d77225db55040a1a890f94a2ab038899e0e5426833af7fa80353fe"
+    },
+    "post_onset_audit.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_audit.csv",
+      "size": 36235,
+      "sha256": "7081804d607b40264e4c9a9e288035cea027f27a331590625fc3849e42ed4479"
+    },
+    "post_onset_audit_summary.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_audit_summary.csv",
+      "size": 720,
+      "sha256": "1efb227250e00fc4c14fa95c7859def235ef59cc9831b99368d1d6f9bc15b39e"
+    },
+    "post_onset_bins.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_bins.csv",
+      "size": 8110,
+      "sha256": "8eb71c94e1229478982ce7ad73dfc91814a0e1558a8a778907e410962902778d"
+    },
+    "post_onset_bins\\tech_sleep_onset_start_bins.png": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_bins\\tech_sleep_onset_start_bins.png",
+      "size": 105945,
+      "sha256": "8b5ab97ba4b285b27394a2c381e28eb77e81275d9688ab3af984c30a9c5a7e49"
+    },
+    "post_onset_bins\\first_asleep_marker_bins.png": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\post_onset_bins\\first_asleep_marker_bins.png",
+      "size": 106439,
+      "sha256": "b36261c0376d20cb59d1f3d26bff37c1de6b084139b515ddf6ea66766cc02580"
+    },
+    "waveforms\\waveform_summary.csv": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\waveforms\\waveform_summary.csv",
+      "size": 597,
+      "sha256": "01a41201dc1fce1575e994a921127708d032c9743ecbb1b600116c56dd38f74e"
+    },
+    "waveforms\\technician_sleep_onset_clip_waveforms.png": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\waveforms\\technician_sleep_onset_clip_waveforms.png",
+      "size": 265368,
+      "sha256": "23ce7d22dd4dfe19268da2edf9912cd5fa55e9b705f3873ae8ae785fb190d89e"
+    },
+    "waveforms\\first_30m_after_asleep_marker_waveforms.png": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\waveforms\\first_30m_after_asleep_marker_waveforms.png",
+      "size": 273541,
+      "sha256": "1db08375c4a896102cd7e685f4dc243d94f452cc9e9e270de42110cd27c43625"
+    },
+    "waveforms\\technician_slow_sleep_clip_waveforms.png": {
+      "path": "C:\\Users\\ericm\\projects\\eeg-lateralization-toolkit\\demo_data\\report\\validation\\waveforms\\technician_slow_sleep_clip_waveforms.png",
+      "size": 210567,
+      "sha256": "7ed57423d9af6930f1d14731780d4253ffc13a1ed582ada428a89f1a10113e06"
+    }
+  }
+}

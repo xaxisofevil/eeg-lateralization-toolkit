@@ -1,0 +1,6 @@
+event_type,text,start_s,end_s,duration_s
+Comment,Eyes Closed,5998.000,5998.000,0.000
+Comment,7hz,5998.500,5998.500,0.000
+UserClipEvent,sleep onset with increased rt. occipital parietal sw,6000.000,6300.000,300.000
+Comment,Monitored by PDL. PT Asleep,6300.000,6300.000,0.000
+UserClipEvent,slow sleep,6600.000,6900.000,300.000
